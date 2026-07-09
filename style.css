@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;700&display=swap');
+
+body {
+    font-family: 'Zen Old Mincho', serif; /* Zen Old Mincho を適用 */
+    line-height: 1.8; /* 行間を広げて読みやすく */
+    margin: 0;
+    padding: 0;
+    background-color: #fcfaf7; /* オフホワイト系の背景色 */
+    color: #555; /* 落ち着いたグレー系の文字色 */
+}
+
+header {
+    background-color: #fcfaf7; /* 背景色と合わせる */
+    color: #555;
+    padding: 3rem 0 1rem; /* 上下の余白を広げる */
+    text-align: center;
+    border-bottom: 1px solid #eee; /* 控えめな区切り線 */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8rem; /* 少し大きめのタイトル */
+    font-weight: normal; /* 太字を解除 */
+    letter-spacing: 0.1em; /* 文字間隔を少し広げる */
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    color: #777;
+}
+
+main {
+    padding: 40px 20px; /* 上下の余白を広げる */
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fff;
+}
+
+.intro-text {
+    text-align: center !important;
+    margin-bottom: 40px; /* 下の余白をさらに増やす */
+    padding-top: 20px; /* 上にも余白を追加 */
+    padding-bottom: 20px; /* 線との間に余白 */
+    border-bottom: 1px solid #ccc; /* 下線を追加 */
+    font-size: 1.3rem; /* フォントサイズを拡大 */
+    color: #666;
+}
+
+.rule-section {
+    margin-bottom: 40px; /* セクション間の余白を広げる */
+    padding-bottom: 30px;
+}
+
+.rule-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.rule-section h2 {
+    color: #333; /* 落ち着いた黒色 */
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-weight: normal;
+    text-align: center;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.rule-section p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-align: justify; /* 両端揃え */
+}
+
+.rule-section ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.rule-section ul li {
+    background-color: #fcfaf7; /* 背景色と合わせる */
+    margin-bottom: 12px;
+    padding: 15px 20px;
+    border-radius: 5px;
+    font-size: 1.05rem;
+}
+
+.rule-section ul li strong {
+    color: #444; /* 少し濃いグレー */
+    display: block; /* 強調部分をブロック要素にして改行 */
+    margin-bottom: 5px;
+}
+
+a {
+    color: #555; /* リンク色もグレー系に */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    background-color: #fcfaf7; /* 背景色と合わせる */
+    color: #777;
+    font-size: 0.95rem;
+    border-top: 1px solid #eee; /* 控えめな区切り線 */
+}
